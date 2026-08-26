@@ -1,28 +1,17 @@
-const fila = ["Robert ","Laura ","Luiz "];
-
-console.log("fila de clientes " + fila);
-
-function atendeCliente(cliente){
-    console.log("Atendendo cliente: " + cliente);
-    
-    fila.shift();
-
+function adicionarCliente() {
+    let nome = prompt("Digite o nome do cliente: ");
+    if (nome) {
+        fila.push(nome);
+    }
 }
-
-function exibirFila (fila){
-    if (fila <1){
-        console.log("Fila Vazia");
-        } else 
-            console.log(fila);
-
+function atenderCliente() {
+    if (fila.length > 0) {
+        let nome = fila.shift();
+        alert("Cliente: " + nome  +" atendido!");
+    }
+    else {
+        alert("Fila vazia");
+    }
 }
-while (fila.length >0){
-    atendeCliente(fila[0]);
-    exibirFila (fila);
-
-}
-console.log("Fim da fila");
-
-
 
 
