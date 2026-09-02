@@ -10,7 +10,6 @@ export class ContaCorrente {
         this.saldo = pSaldo;
     }
     
-    //Ações da classe - Métodos
     consultarSaldo(){
         console.log("Saldo de " + this.nomeCliente + " - R$ " + this.saldo);
     }
